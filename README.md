@@ -1,46 +1,104 @@
-<h1 align="center">Hey there! I'm Amar Khera 👋</h1>
+ AMAR KHERA | DEFENCE SYSTEMS ENGINEER :root{ --bg:#05060a; --panel:#0b0e18; --violet:#7a6cff; --blue:#4aa3ff; --cyan:#2dd4ff; --amber:#ffb454; --red:#ff5f5f; --text:#d7dcff; } \*{box-sizing:border-box} body{ margin:0; padding:26px; background:radial-gradient(circle at center, #0b0e1c 0%, var(--bg) 72%); color:var(--text); font-family:"JetBrains Mono","Courier New",monospace; text-shadow:0 0 2px rgba(122,108,255,.35); } /\* CRT Scanlines \*/ body::after{ content:""; position:fixed; inset:0; pointer-events:none; background:repeating-linear-gradient( to bottom, rgba(0,0,0,.32), rgba(0,0,0,.32) 1px, rgba(255,255,255,.02) 2px ); mix-blend-mode:overlay; } /\* Background Tech \*/ .micro-grid{ position:fixed; inset:0; pointer-events:none; background: repeating-linear-gradient(to right, rgba(74,163,255,.12) 0, rgba(74,163,255,.12) 1px, transparent 1px, transparent 56px), repeating-linear-gradient(to bottom, rgba(74,163,255,.12) 0, rgba(74,163,255,.12) 1px, transparent 1px, transparent 56px); opacity:.18; } .glyphs{ position:fixed; inset:0; pointer-events:none; background: linear-gradient(transparent 85%, rgba(122,108,255,.35)), repeating-linear-gradient(to right, rgba(122,108,255,.08) 0, rgba(122,108,255,.08) 1px, transparent 1px, transparent 34px); animation:glyphFall 7s linear infinite; } @keyframes glyphFall{to{background-position:0 300px}} .alert{ color:var(--red); font-weight:bold; animation:alertBlink 1.2s steps(1) infinite; } @keyframes alertBlink{50%{opacity:.4}} h1,h2,h3{ color:#eef1ff; text-shadow:0 0 10px rgba(122,108,255,.6); } hr{ border:none; height:1px; margin:30px 0; background:linear-gradient(to right, transparent, var(--violet), transparent); } .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; } .panel{ background:rgba(11,14,24,.88); padding:18px; border-left:4px solid var(--violet); box-shadow:0 0 22px rgba(74,163,255,.18); } pre{ margin:0; white-space:pre-wrap; font-size:14px; } .cursor::after{ content:"█"; margin-left:6px; animation:blink 1s steps(1) infinite; } @keyframes blink{50%{opacity:0}} @media(max-width:1000px){ .grid{grid-template-columns:1fr} }
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00FF00&center=true&vCenter=true&width=435&lines=Electronics+%26+Code+Wizard!;ESP32%2C+Arduino%2C+Raspberry+Pi+%F0%9F%94%8C;Always+debugging+life+and+code..." />
-</p>
+⟨⟨ AMAR KHERA ⟩⟩
+================
 
----
+![](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&pause=700&color=7A6CFF&center=true&vCenter=true&width=1000&lines=DEFENCE+ELECTRONICS+%26+MICROELECTRONICS;Drone+Avionics+%7C+ISR+%7C+Embedded+AI;RTOS+Driven+Systems+for+Hostile+Environments)
 
-🌟 **About Me**  
-🎓 B.Tech in Electronics & Communication  
-🛠️ Microcontrollers: `Arduino`, `ESP32`, `Raspberry Pi`  
-💡 Projects: Automation, IoT, Embedded AI, Mechanical Design, 3D Design  
-⚡ I bring circuits to life and robots to mischief 😈  
+* * *
 
----
+### ⚙️ MICROELECTRONICS & HARDWARE
 
-🚀 **Tech Stack**  
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=yellow)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat&logo=raspberry%20pi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-black?style=flat&logo=espressif)
+• MCU / SoC design (ESP32, ARM Cortex)
+• Mixed-signal interfacing
+• EMI/EMC-conscious PCB routing
+• Multi-layer power & signal isolation
+• Brownout, watchdog & reset logic
 
----
+* * *
 
-📈 **GitHub Stats**  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DebugDroid-15&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DebugDroid-15&theme=tokyonight" />
-</p>
+### 🔋 POWER & RELIABILITY
 
----
+• Li-ion / LiPo power modeling
+• Peak-current & surge handling
+• Thermal derating
+• Safe-state recovery logic
+• Long-duration endurance planning
 
-🔭 **Currently Working On**
-- 🤖 **AI-based Maze Solving Bot** – Building an intelligent pathfinder using ESP32 + sensors.
-- 🩺 **Smart Health Tracker App** – Mobile app for live monitoring vitals using sensors + Android Studio.
-- ⚙️ **Sensor Calibration System** – Tuning IR & ultrasonic sensors with Raspberry Pi to build a *blazing fast* line follower bot.
+### 🛩️ DRONE & AVIONICS SYSTEMS
 
-📫 **Reach Me At**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/amar-khera-161029330/)  
-📧 Email: `amar.khera1504@gmail.com`
+• Flight-control abstraction layers
+• IMU + GPS + Barometer fusion
+• Autonomous waypoint navigation
+• Manual override & RTH failsafes
+• Payload-aware control loops
 
----
+* * *
 
-🎮 **Fun Fact:**  
-I code better after coffee and chaos ☕⚡  
+### 🧠 RTOS TIMING & SCHEDULING
+
+RTOS Model : Preemptive (FreeRTOS-style)
+
+Time ─────────────────────────────────────────▶
+
+\[ Sensor Read \] ████
+\[ IMU Fusion  \]     ██████
+\[ Control PID \]           ████
+\[ Motor PWM  \]                ██
+\[ AI Infer   \]     ██████████
+\[ Telemetry  \]                     ███
+
+• Hard real-time control tasks isolated
+• AI tasks run at lower priority
+• Watchdog monitors deadline misses
+• Deterministic motor update loop
+
+### 📡 ISR / RF / EW AWARENESS
+
+• RF spectrum monitoring
+• Interference detection
+• Adaptive comms behavior
+• Low-signature modes
+
+STATUS : EW ACTIVITY DETECTED
+
+* * *
+
+### 🎯 MISSION PROFILES
+
+SURVEILLANCE MODE
+• Persistent loitering
+• Sensor-heavy, low-speed
+• Power-optimized AI inference
+
+STRIKE / INTERCEPT MODE
+• High-speed control loops
+• Reduced comms chatter
+• Aggressive PID tuning
+• Thermal & power spikes allowed
+
+LOGISTICS / SUPPORT MODE
+• Payload-priority control
+• Energy-aware routing
+• Redundant navigation sensors
+
+* * *
+
+### 🧪 VALIDATION & TESTING
+
+• RTOS task stress testing
+• Timing jitter analysis
+• Fault injection (sensor loss)
+• EMI & power stress tests
+• Field validation loops
+
+* * *
+
+☕ OPERATIONAL STATE
+-------------------
+
+Microelectronics Stack : STABLE
+RTOS Scheduler         : NOMINAL
+Flight Control         : LOCKED
+AI Inference           : ACTIVE
+Mission Profile        : ISR / AUTONOMOUS
