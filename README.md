@@ -92,7 +92,6 @@ Time ─────────────────────────
 
 | System | Domain & Status | Architecture & Verified Evidence |
 | :--- | :--- | :--- |
-| **[BhumiCare](https://github.com/DebugDroid-15/BhumiCare)** | IoT Agriculture · `Prototype` | **Hardware:** ESP32, DHT11, MQ-2, GPS NEO-6M, Soil Moisture, NPK (RS485), LDR, Waveshare I2C LCD. **Software:** Embedded firmware & real-time dashboard (public repo v1: HTML/Firebase; React/TS & FastAPI in active architecture). |
 | **BATPRO** | Predictive ML · `Completed Study` | Battery health estimation with **XGBoost** on **7,565 CSV records** — **MAE:** `0.01248`, **R²:** `0.99539` *(computational evaluation)*. |
 | **AURA-NET** | Environmental AI · `In Development` | PM2.5 prediction & geospatial intelligence (**Delhi 2020–2023 data**) using Python, FastAPI, React, TypeScript, Recharts, Leaflet, MQTT, SimPy, Random Forest. |
 | **Rice Classification** | Computer Vision · `Completed Study` | Five Odisha rice varieties classified via **EfficientNetB0** & **ConvNeXt** — **Test Accuracy:** `0.96`. |
