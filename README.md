@@ -39,6 +39,84 @@ Research Direction : Microelectronics & VLSI · Embedded RTOS · UAV Avionics ·
 
 ---
 
+## 🧩 Iconic Stack: Languages, IoT Boards, AI & Companies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,java,ts,js,react,nextjs,fastapi,nodejs,postgres,supabase,pytorch,tensorflow,arduino,raspberrypi,vscode,git,github,docker,vercel&theme=dark&perline=11" alt="Core Technology Icons" />
+</div>
+
+<br/>
+
+### 💻 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+</p>
+
+### 🔌 IoT Boards, Embedded & Hardware Ecosystem
+<p>
+  <img src="https://img.shields.io/badge/Espressif-ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="Espressif ESP32" />
+  <img src="https://img.shields.io/badge/Arduino-Platform-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi-Pico_%2F_Zero_2W_%2F_5-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/NVIDIA-Jetson_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA Jetson Nano" />
+  <img src="https://img.shields.io/badge/PlatformIO-Embedded-FF7F00?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO" />
+  <img src="https://img.shields.io/badge/FreeRTOS-Concepts-0A192F?style=for-the-badge&logo=arm&logoColor=00E5FF" alt="FreeRTOS" />
+  <img src="https://img.shields.io/badge/LoRa-RA--02-0F294A?style=for-the-badge&logo=rss&logoColor=00FF9C" alt="LoRa RA-02" />
+  <img src="https://img.shields.io/badge/GSM-SIM800L-0F294A?style=for-the-badge&logo=cellular&logoColor=00E5FF" alt="SIM800L" />
+</p>
+
+### 🧠 AI, Machine Learning & Edge Intelligence
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=xgboost&logoColor=white" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Ultralytics-YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=00E5FF" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Edge_Impulse-TinyML-0A192F?style=for-the-badge&logo=edgeimpulse&logoColor=00FF9C" alt="Edge Impulse" />
+  <img src="https://img.shields.io/badge/Ollama-Local_LLM-0D1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/RAG-Architecture-0F294A?style=for-the-badge&logo=openai&logoColor=00E5FF" alt="RAG" />
+</p>
+
+### 🌐 Web, Backend & Telemetry Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
+
+### 🛠️ Engineering CAD, Simulation & Dev Tools
+<p>
+  <img src="https://img.shields.io/badge/AutoCAD_Electrical-E51937?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD Electrical" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/Multisim-03B585?style=for-the-badge&logo=ni&logoColor=white" alt="Multisim" />
+  <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Fusion 360" />
+  <img src="https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+### 🏢 Organizations, Leadership & Technical Communities
+<p>
+  <a href="https://protocolindustry.com"><img src="https://img.shields.io/badge/Protocol_Industry-Founder_(2020--Present)-0A192F?style=for-the-badge&logo=lightning&logoColor=00E5FF" alt="Protocol Industry" /></a>
+  <img src="https://img.shields.io/badge/ITER_Robotics_Club-IoT_Lead_%7C_Ex--Electrical_Design-0F294A?style=for-the-badge&logo=robotframework&logoColor=00FF9C" alt="ITER Robotics Club" />
+  <img src="https://img.shields.io/badge/Internet_Society-Member-0A192F?style=for-the-badge&logo=internetarchive&logoColor=38BDF8" alt="Internet Society" />
+  <img src="https://img.shields.io/badge/NVIDIA_AI_Turkey-Community_Member-0D1117?style=for-the-badge&logo=nvidia&logoColor=76B900" alt="NVIDIA AI Turkey Community" />
+</p>
+
+---
+
 ## ⚙️ Core Engineering Domains
 
 <table>
