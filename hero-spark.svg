@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B14"/>
+      <stop offset="50%" stop-color="#0A192F"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="sparkBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="pcbGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#112240" stroke-width="0.9"/>
+    </pattern>
+
+    <filter id="arcGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .title-engrave {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        font-size: 76px;
+        font-weight: 800;
+        letter-spacing: 8px;
+        fill: transparent;
+        stroke: #00E5FF;
+        stroke-width: 2;
+        stroke-dasharray: 520;
+        stroke-dashoffset: 520;
+        animation: engrave 2.8s cubic-bezier(0.16, 1, 0.3, 1) forwards,
+                   fillIn 1.2s ease-out 2.1s forwards;
+      }
+      .subtitle {
+        font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace;
+        font-size: 16px;
+        font-weight: 600;
+        letter-spacing: 2.5px;
+        fill: #00E5FF;
+        opacity: 0;
+        animation: fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.5s forwards;
+      }
+      .trace {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 420;
+        animation: traceDraw 2.4s cubic-bezier(0.16, 1, 0.3, 1) 0.4s forwards;
+      }
+      .spark-sweep {
+        animation: sweepX 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .spark-dot {
+        animation: sparkFlicker 0.14s linear infinite, sweepX 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes engrave {
+        0% { stroke-dashoffset: 520; stroke: #FFFFFF; }
+        70% { stroke: #00E5FF; }
+        100% { stroke-dashoffset: 0; stroke: #00E5FF; }
+      }
+      @keyframes fillIn {
+        0% { fill: rgba(255, 255, 255, 0); }
+        100% { fill: #F0F6FC; }
+      }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(12px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes traceDraw {
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes sweepX {
+        0% { transform: translateX(220px); opacity: 0; }
+        10% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateX(980px); opacity: 0; }
+      }
+      @keyframes sparkFlicker {
+        0%, 100% { r: 4.5; opacity: 1; }
+        50% { r: 7; opacity: 0.55; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas & PCB Grid -->
+  <rect width="1200" height="240" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.2"/>
+  <rect width="1200" height="240" rx="10" fill="url(#pcbGrid)" opacity="0.55"/>
+
+  <!-- Engraved Circuit Traces -->
+  <path class="trace" d="M 40 50 H 170 L 200 80 H 255" fill="none" stroke="#00E5FF" stroke-width="1.6" opacity="0.65" filter="url(#arcGlow)"/>
+  <path class="trace" d="M 1160 190 H 1030 L 1000 160 H 945" fill="none" stroke="#00FF9C" stroke-width="1.6" opacity="0.65" filter="url(#arcGlow)"/>
+
+  <!-- Laser / EDM Spark Engraving Title -->
+  <text x="600" y="132" text-anchor="middle" class="title-engrave" filter="url(#arcGlow)">AMAR KHERA</text>
+
+  <!-- Sweeping Electric Arc & Spark Head -->
+  <line x1="0" y1="68" x2="0" y2="148" stroke="url(#sparkBeam)" stroke-width="3" class="spark-sweep" filter="url(#arcGlow)"/>
+  <circle cx="0" cy="108" r="5" fill="#FFFFFF" class="spark-dot" filter="url(#arcGlow)"/>
+
+  <!-- Flying Micro-Sparks -->
+  <g filter="url(#arcGlow)">
+    <circle cx="600" cy="108" r="2" fill="#00E5FF">
+      <animate attributeName="cx" values="260;940" dur="2.6s" fill="freeze"/>
+      <animate attributeName="cy" values="108;86;124;94;118;108" dur="2.6s" fill="freeze"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" fill="freeze"/>
+    </circle>
+    <circle cx="600" cy="116" r="1.8" fill="#00FF9C">
+      <animate attributeName="cx" values="250;930" dur="2.6s" fill="freeze"/>
+      <animate attributeName="cy" values="116;134;92;128;98;116" dur="2.6s" fill="freeze"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" fill="freeze"/>
+    </circle>
+  </g>
+
+  <!-- Subtitle Reveal -->
+  <text x="600" y="182" text-anchor="middle" class="subtitle">ECE STUDENT  ·  EMBEDDED SYSTEMS  ·  MICROELECTRONICS RESEARCH</text>
+</svg>
