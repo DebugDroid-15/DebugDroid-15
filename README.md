@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Hero Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0F294A,100:00E5FF&height=220&section=header&text=%E2%9F%A8%E2%9F%A8%20AMAR%20KHERA%20%E2%9F%A9%E2%9F%A9&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ECE%20Undergraduate%20%7C%20Embedded%20Systems%20%26%20IoT%20%7C%20Microelectronics%20Research&descAlignY=60&descColor=00E5FF" width="100%" alt="Amar Khera Engineering Portfolio Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:0F294A,100:00E5FF&height=210&section=header&text=AMAR%20KHERA&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ECE%20Student%20%7C%20Embedded%20Systems%20%7C%20Microelectronics%20Research&descAlignY=60&descColor=00E5FF" width="100%" alt="Amar Khera Engineering Portfolio Banner" />
 
 <!-- Kinetic Typing Headline -->
 <a href="https://github.com/DebugDroid-15">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=800&lines=B.Tech.+ECE+(2024%E2%80%932028)+%7C+ITER%2C+Siksha+'O'+Anusandhan+University;Electronics+Designer+%26+Embedded+Systems+Engineer;Founder%2C+Protocol+Industry+%7C+IoT+Lead%2C+ITER+Robotics+Club;Aspiring+Microelectronics%2C+VLSI+%26+Edge-AI+Researcher" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=900&lines=B.Tech.+ECE+(2024-2028)+%7C+ITER%2C+SOA+University;Electronics+Designer+%26+Embedded+Systems+Engineer;Founder%2C+Protocol+Industry+%7C+IoT+Lead%2C+ITER+Robotics+Club;Aspiring+Microelectronics%2C+VLSI+%26+Edge-AI+Researcher" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -20,7 +20,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00E5FF,100:0A192F&height=2&section=header" width="100%" />
+---
 
 ## ⚡ Engineering Identity & Telemetry
 
@@ -37,7 +37,7 @@ Research Direction : Microelectronics & VLSI · Embedded RTOS · UAV Avionics ·
 
 > **Engineering Doctrine:** `Determinism over speed.` · `Reliability over novelty.` · `Architecture over ad-hoc patches.`
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00E5FF,100:0A192F&height=2&section=header" width="100%" />
+---
 
 ## ⚙️ Core Engineering Domains
 
@@ -86,7 +86,7 @@ Time ─────────────────────────
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00E5FF,100:0A192F&height=2&section=header" width="100%" />
+---
 
 ## 🚀 Featured Engineering Systems
 
@@ -113,7 +113,7 @@ Time ─────────────────────────
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00E5FF,100:0A192F&height=2&section=header" width="100%" />
+---
 
 ## 🏆 CODING PROFICIENCY & VERIFIED CERTIFICATIONS
 
@@ -139,7 +139,7 @@ Profile: **[hackerrank.com/profile/amar_khera1504](https://hackerrank.com/profil
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A192F,50:00E5FF,100:0A192F&height=2&section=header" width="100%" />
+---
 
 ## 📊 Live GitHub Telemetry
 
