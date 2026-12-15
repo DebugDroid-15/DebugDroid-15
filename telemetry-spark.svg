@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" height="310">
+  <defs>
+    <filter id="g1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .engrave-box {
+        fill: #0A1220; stroke: #00E5FF; stroke-width: 1.4;
+        stroke-dasharray: 2800; stroke-dashoffset: 2800;
+        animation: drawBox 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      .engrave-hdr {
+        fill: transparent; stroke: #00E5FF; stroke-width: 1;
+        stroke-dasharray: 420; stroke-dashoffset: 420;
+        animation: drawHdr 2s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards, fillCyan 0.8s ease 1.4s forwards;
+      }
+      .txt-in { opacity: 0; animation: fadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.2s forwards; }
+      .txt-in-2 { opacity: 0; animation: fadeIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 1.6s forwards; }
+      @keyframes drawBox { to { stroke-dashoffset: 0; } }
+      @keyframes drawHdr { to { stroke-dashoffset: 0; } }
+      @keyframes fillCyan { to { fill: #00E5FF; } }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="310" fill="#0D1117"/>
+  <rect x="24" y="14" width="1152" height="282" rx="12" class="engrave-box"/>
+
+  <!-- Section Title Engraved -->
+  <text x="52" y="48" class="mono engrave-hdr" font-size="14" font-weight="700" letter-spacing="3" filter="url(#g1)">01 // ENGINEERING IDENTITY &amp; REAL-TIME DOMAINS</text>
+  <line x1="52" y1="62" x2="1148" y2="62" stroke="#18273E" stroke-width="1"/>
+
+  <!-- Left Column: Hardware & Microelectronics -->
+  <g transform="translate(52, 92)" class="txt-in">
+    <text y="0" class="sans" font-size="17" font-weight="700" fill="#FFFFFF">Microelectronics &amp; Hardware</text>
+    <text y="28" class="mono" font-size="12.5" fill="#8B949E">MCUs / SoCs   : ESP32 · RPi Pico · ARM Cortex · Jetson Nano</text>
+    <text y="50" class="mono" font-size="12.5" fill="#8B949E">Interfaces    : I2C · SPI · UART · RS485 · PWM · ADC</text>
+    <text y="72" class="mono" font-size="12.5" fill="#8B949E">CAD &amp; Design  : AutoCAD Electrical · Multisim · MATLAB</text>
+    <text y="94" class="mono" font-size="12.5" fill="#00FF9C">Research      : Layer-Partitioned Dual-Mode IC Architecture</text>
+    <text y="122" class="mono" font-size="12" fill="#00E5FF">Academic      : B.Tech. ECE (2024–2028) · ITER, SOA Univ.</text>
+    <text y="144" class="mono" font-size="12" fill="#8B949E">Leadership    : Founder, Protocol Industry · IoT Lead, ITER RC</text>
+  </g>
+
+  <!-- Right Column: Live Animated RTOS & Signal Timing -->
+  <g transform="translate(630, 84)" class="txt-in-2">
+    <text y="8" class="sans" font-size="17" font-weight="700" fill="#FFFFFF">Conceptual RTOS &amp; Edge-AI Pipeline</text>
+    <rect x="0" y="24" width="510" height="148" rx="8" fill="#060B14" stroke="#18273E" stroke-width="1.2"/>
+
+    <text x="16" y="50" class="mono" font-size="11.5" fill="#C9D1D9">Sensor Read</text>
+    <rect x="130" y="39" width="75" height="13" rx="3" fill="#00E5FF"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/></rect>
+
+    <text x="16" y="76" class="mono" font-size="11.5" fill="#C9D1D9">IMU Fusion</text>
+    <rect x="205" y="65" width="90" height="13" rx="3" fill="#38BDF8"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" begin="0.3s" repeatCount="indefinite"/></rect>
+
+    <text x="16" y="102" class="mono" font-size="11.5" fill="#C9D1D9">Control PID</text>
+    <rect x="295" y="91" width="60" height="13" rx="3" fill="#00FF9C"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" begin="0.6s" repeatCount="indefinite"/></rect>
+
+    <text x="16" y="128" class="mono" font-size="11.5" fill="#C9D1D9">Edge AI Infer</text>
+    <rect x="180" y="117" width="160" height="13" rx="3" fill="#818CF8"><animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.3s" begin="0.4s" repeatCount="indefinite"/></rect>
+
+    <text x="16" y="154" class="mono" font-size="11.5" fill="#C9D1D9">MQTT / LoRa</text>
+    <rect x="355" y="143" width="110" height="13" rx="3" fill="#34D399"><animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" begin="0.9s" repeatCount="indefinite"/></rect>
+
+    <!-- Sweeping Spark Cursor -->
+    <line x1="130" y1="30" x2="130" y2="165" stroke="#00FF9C" stroke-width="1.5" filter="url(#g1)">
+      <animate attributeName="x1" values="130;485;130" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="130;485;130" dur="3.4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+</svg>
